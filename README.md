@@ -9,4 +9,4 @@ In this Project I have cleaned the sales data and add interactive KPI card dashb
 - XLOOKUP & Conditional Formatting
 
 ## Dashboard Preview
-![Dashboard](Retail_Sales_dashboard screenshot.png)
+![Dashboard](Retail_Sales_dashboard.png)
